@@ -5,7 +5,7 @@
 | Role | Details |
 | :--- | :--- |
 | **Student Name** | Sunny Patel |
-| **Registration Number** | 24BAi10976 |
+| **Registration Number** | 24BAI10976 |
 | **Chosen Software** | Apache HTTP Server (`apache2`) |
 | **Environment** | Ubuntu 24.04 LTS |
 
@@ -28,6 +28,7 @@ This repository contains the practical shell scripting component of the Open Sou
 | `script5.sh` | **Manifesto Generator** | An interactive script that prompts the user for input regarding their FOSS philosophy and generates a personalized `.txt` manifesto. <br>*(Concepts: User Input (read), File Redirection, String Concatenation)* |
 
 ---
+
 
 ## ⚙️ System Dependencies
 
